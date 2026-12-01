@@ -1,0 +1,12 @@
+#BlueJ class context
+comment0.target=Ejercicio3
+comment0.text=\r\n\ Modifica\ la\ Actividad\ de\ aplicaci\u00F3n\ 5.12\ para\ que\ la\ funci\u00F3n\ no\ modifique\ la\ tabla\ que\ se\ pasa\ como\ par\u00E1metro\ y,\r\n\ en\ su\ lugar,\ cree\ y\ devuelva\ una\ copia\ de\ la\ tabla\ donde\ se\ han\ desordenado\ los\ valores\ de\ los\ elementos.\ \r\n\ \r\n\ @author\ (Tony)\ \r\n\ @version\ (5.13.V2)\r\n
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+comment2.params=t\ t2
+comment2.target=int[]\ copiarArray(int[],\ int[])
+comment3.params=t2
+comment3.target=void\ pintarT2(int[])
+comment4.params=t2
+comment4.target=void\ desordenar(int[])
+numComments=5

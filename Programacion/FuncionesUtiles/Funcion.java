@@ -314,8 +314,8 @@ public class Funcion {
     public static int [] desordenarArray(int t []) {
         int aux = 0;
         
-        for (int i = t.length - 1; i > 0; i--) { 
-            int nuevaPosicion = (int)(Math.random() * (i+1)); 
+        for(int i = 0; i < t.length; i++) {
+            int nuevaPosicion = (int)(Math.random() * (i+1));
             
             aux = t[i];
             t[i] = t[nuevaPosicion];
