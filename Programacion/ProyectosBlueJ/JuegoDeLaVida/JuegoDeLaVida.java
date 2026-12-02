@@ -23,6 +23,7 @@ public class JuegoDeLaVida {
             System.out.println("Generacion nº: " + generacion);
             pintarTablero(mapa,filas,columnas);
             Thread.sleep(300);
+            refrescarPantalla();
         }
     }
     
@@ -106,5 +107,10 @@ public class JuegoDeLaVida {
         }
         
         return mapa2;
+    }
+    
+    public static void refrescarPantalla() {
+        System.out.print("\f");
+        System.out.flush();
     }
 }

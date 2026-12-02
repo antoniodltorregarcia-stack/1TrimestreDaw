@@ -9,4 +9,6 @@ comment3.params=mapa\ filas\ columnas
 comment3.target=int[][]\ primeraGeneracion(int[][],\ int,\ int)
 comment4.params=mapa\ filas\ columnas
 comment4.target=int[][]\ siguienteGeneracion(int[][],\ int,\ int)
-numComments=5
+comment5.params=
+comment5.target=void\ refrescarPantalla()
+numComments=6
