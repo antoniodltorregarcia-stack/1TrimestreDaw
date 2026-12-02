@@ -18,17 +18,56 @@ public class Ejercicio4 {
         Scanner sc = new Scanner(System.in);
         
         int sueldo = 0;
-        int cantSueldos = 0;
-        int t[];
+        int t[] = new int [0];
+        t = introducirSueldo(sc,t,sueldo);
+        t = Funcion.ordenarDeMayorAMenor(t);
         
-        do {
-            sueldo = Funcion.leerInt(sc, "Introduce tu sueldo");
-            
-            
-        } while (sueldo != -1);
+        System.out.println("Sueldos ordenados decrecientemente: ");
+        Funcion.pintarArray(t);
+        
+        System.out.println("Sueldo máximo: " + t[0]);
+        
+        System.out.println("Sueldo mínimo: "+ t[t.length - 1]);
+        
+        System.out.println("Media de los sueldos: " + calcularMedia(t));
+        
     }
     
-    public static int [] introducirSueldo(int t[], int sueldo) {
+    public static int calcularMedia (int t[]) {
+        int total = 0;
+        
+        for(int i = 0; i < t.length; i++) {
+            total += t[i];
+        }
+        
+        return total / t.length;
+    }
+    
+    
+    public static int [] introducirSueldo(Scanner sc, int t[], int sueldo) {
+        int cont = 0;
+        
+        do {
+            sueldo = Funcion.leerInt(sc, "Introduce tu sueldo (-1 finaliza el programa)");
+            
+            if (sueldo != -1) {
+                t = aumentarTamañoArray(t);
+                t[cont] = sueldo;
+                cont++;
+            }
+            
+        } while (sueldo != -1);
+        
         return t;
+    }
+    
+    public static int [] aumentarTamañoArray (int t[]) {
+        int t2 [] = new int [t.length + 1];
+        
+        for(int i = 0; i < t.length; i++) {
+            t2[i] = t[i];
+        }
+        
+        return t2;
     }
 }

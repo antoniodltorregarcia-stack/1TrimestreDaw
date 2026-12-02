@@ -1,0 +1,14 @@
+#BlueJ class context
+comment0.target=Ejercicio5
+comment0.text=\r\n\ Debes\ desarrollar\ una\ aplicaci\u00F3n\ que\ ayude\ a\ gestionar\ las\ notas\ de\ un\ centro\ educativo.\ Los\ alumnos\ se\ organizan\ en\ grupos\r\n\ compuestos\ por\ 5\ personas.\ Leer\ las\ notas\ (n\u00FAmeros\ enteros)\ del\ primer,\ segundo\ y\ tercer\ trimestre\ de\ un\ grupo.\r\n\ Debes\ mostrar\ al\ final\ la\ nota\ media\ del\ grupo\ en\ cada\ trimestre\ y\ la\ media\ del\ alumno\ que\ se\ encuentra\ en\ una\ posici\u00F3n\ dada\r\n\ (que\ el\ usuario\ introduce\ por\ teclado).\r\n\ \r\n\ @author\ (Tony)\ \r\n\ @version\ (5.15.V2)\r\n
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+comment2.params=sc\ t
+comment2.target=int[]\ rellenarDatos(java.util.Scanner,\ int[])
+comment3.params=t
+comment3.target=int[]\ aumentarTama\u00F1oArray(int[])
+comment4.params=sc\ t
+comment4.target=void\ mostrarNotasDeUnGrupo(java.util.Scanner,\ int[])
+comment5.params=sc\ t
+comment5.target=int\ mediaGrupo(java.util.Scanner,\ int[])
+numComments=6

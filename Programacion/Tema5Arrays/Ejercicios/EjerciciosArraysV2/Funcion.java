@@ -2,6 +2,9 @@ import java.util.Scanner;
 
 /**
  * Aqui tenemos funciones básicas para el uso en ejercicios o programas simples
+ * Indice:
+ * 1. Funciones de Lectura
+ *  1.1 leerInt (linea 16)
  * 
  * @author (Tony) 
  * @version (FuncionesTema1,2,3)
@@ -353,5 +356,15 @@ public class Funcion {
         }
         
         return t;
+    }
+    
+    public static int [] aumentarTamañoArray (int t[]) {
+        int t2 [] = new int [t.length + 1];
+        
+        for(int i = 0; i < t.length; i++) {
+            t2[i] = t[i];
+        }
+        
+        return t2;
     }
 }

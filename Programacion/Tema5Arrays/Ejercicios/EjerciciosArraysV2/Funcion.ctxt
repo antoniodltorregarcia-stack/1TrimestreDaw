@@ -1,6 +1,6 @@
 #BlueJ class context
 comment0.target=Funcion
-comment0.text=\r\n\ Aqui\ tenemos\ funciones\ b\u00E1sicas\ para\ el\ uso\ en\ ejercicios\ o\ programas\ simples\r\n\ \r\n\ @author\ (Tony)\ \r\n\ @version\ (FuncionesTema1,2,3)\r\n
+comment0.text=\r\n\ Aqui\ tenemos\ funciones\ b\u00E1sicas\ para\ el\ uso\ en\ ejercicios\ o\ programas\ simples\r\n\ Indice\:\r\n\ 1.\ Funciones\ de\ Lectura\r\n\ \ 1.1\ leerInt\ (linea\ 16)\r\n\ \r\n\ @author\ (Tony)\ \r\n\ @version\ (FuncionesTema1,2,3)\r\n
 comment1.params=sc\ msg
 comment1.target=int\ leerInt(java.util.Scanner,\ java.lang.String)
 comment10.params=sc
@@ -47,6 +47,8 @@ comment29.params=t\ n
 comment29.target=int[]\ atrasarElementos(int[],\ int)
 comment3.params=sc\ msg
 comment3.target=java.lang.String\ leerString(java.util.Scanner,\ java.lang.String)
+comment30.params=t
+comment30.target=int[]\ aumentarTama\u00F1oArray(int[])
 comment4.params=sc\ msg
 comment4.target=float\ leerFloat(java.util.Scanner,\ java.lang.String)
 comment5.params=sc
@@ -59,4 +61,4 @@ comment8.params=sc
 comment8.target=double\ restarDosDobles(java.util.Scanner)
 comment9.params=sc
 comment9.target=int\ multiplicarDosEnteros(java.util.Scanner)
-numComments=30
+numComments=31

@@ -2,10 +2,50 @@ import java.util.Scanner;
 
 /**
  * Aqui tenemos funciones básicas para el uso en ejercicios o programas simples
+ * Indice:
+ * 1. Funciones de Lectura
+ *  1.1 leerInt(Scanner sc,String msg)
+ *  1.2 leerDouble(Scanner sc, String msg)
+ *  1.3 leerString(Scanner sc, String msg)
+ *  1.4 leerFloat(Scanner sc, String msg)
+ * 
+ * 2. Funciones de Calculo Sencillas
+ *  2.1 sumarDosEnteros(Scanner sc)
+ *  2.2 sumarDosDobles(Scanner sc)
+ *  2.3 restarDosEnteros(Scanner sc)
+ *  2.4 restarDosDobles(Scanner sc)
+ *  2.5 multiplicarDosEnteros(Scanner sc)
+ *  2.6 multiplicarDosDobles(Scanner sc)
+ *  2.7 dividirDosEnteros(Scanner sc)
+ *  2.8 dividirDosDobles(Scanner sc)
+ *  2.9 moduloDosEnteros(Scanner sc)
+ *  2.10 potenciaDosEnteros(Scanner sc)
+ *  2.11 moduloDosDobles(Scanner sc)
+ *  2.12 esPar(Scanner sc)
+ *  2.13 esPrimo(Scanner sc)
+ * 
+ * 3. Funciones de Calculo
+ *  3.1 calcularMedia(Scanner sc)
+ *  3.2 minimoComunMultiploDosNumeros(Scanner sc)
+ *  3.3 maximoComunDivisorDosNumeros(Scanner sc)
+ * 
+ * 4. Funciones para uso de Arrays
+ *  4.1 rellenarArray (Scanner sc)
+ *  4.2 pintarArray (int t[])
+ *  4.3 ordenarDeMenorAMayor(int t[])
+ *  4.4 ordenarDeMayorAMenor(int t[])
+ *  4.5 eliminarElementoDeArray(int t[], int n)
+ *  4.6 agregarNumerosAlArray (int t [], int n)
+ *  4.7 desordenarArray(int t [])
+ *  4.8 adelantarElementos(int t [], int n)
+ *  4.9 atrasarElementos(int t [], int n)
+ *  4.10 aumentarTamañoArray (int t[])
  * 
  * @author (Tony) 
- * @version (FuncionesTema1,2,3)
+ * @version (FuncionesUtiles)
  */
+
+
 public class Funcion {
     
     
@@ -353,5 +393,15 @@ public class Funcion {
         }
         
         return t;
+    }
+    
+    public static int [] aumentarTamañoArray (int t[]) {
+        int t2 [] = new int [t.length + 1];
+        
+        for(int i = 0; i < t.length; i++) {
+            t2[i] = t[i];
+        }
+        
+        return t2;
     }
 }
