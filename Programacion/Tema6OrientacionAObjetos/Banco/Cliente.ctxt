@@ -1,0 +1,22 @@
+#BlueJ class context
+comment0.target=Cliente
+comment0.text=\r\n\ Write\ a\ description\ of\ class\ Cliente\ here.\r\n\ \r\n\ @author\ (your\ name)\ \r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=dni\ nombre\ sueldo\ edad
+comment1.target=Cliente(java.lang.String,\ java.lang.String,\ double,\ int)
+comment2.params=
+comment2.target=java.lang.String\ getDni()
+comment3.params=dni
+comment3.target=void\ setDni(java.lang.String)
+comment4.params=
+comment4.target=java.lang.String\ getNombre()
+comment5.params=nombre
+comment5.target=void\ setNombre(java.lang.String)
+comment6.params=
+comment6.target=double\ getSueldo()
+comment7.params=sueldo
+comment7.target=void\ setSueldo(double)
+comment8.params=
+comment8.target=int\ getEdad()
+comment9.params=
+comment9.target=void\ setEdad()
+numComments=10

@@ -54,12 +54,14 @@ public class Funcion {
     public static int leerInt(Scanner sc,String msg) {
         System.out.println(msg);
         int n = sc.nextInt();
+        sc.nextLine();
         return n;
     }
     
     public static double leerDouble(Scanner sc, String msg) {
         System.out.println(msg);
         double n = sc.nextDouble();
+        sc.nextLine();
         return n;
     }
     
@@ -72,6 +74,7 @@ public class Funcion {
     public static float leerFloat(Scanner sc, String msg) {
         System.out.println(msg);
         float n = sc.nextFloat();
+        sc.nextLine();
         return n;
     }
     
