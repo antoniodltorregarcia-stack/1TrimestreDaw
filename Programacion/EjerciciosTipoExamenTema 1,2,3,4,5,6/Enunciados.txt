@@ -1,0 +1,32 @@
+Ejercicio 1. Proyecto “Carrera popular”.
+Tenemos un proyecto donde necesitamos implementar un prototipo. Se trata de un sistema de control de inscripciones de personas en una carrera popular urbana. La carrera tendrá como máximo 100 participantes. Un participante puede inscribirse en la carrera dando su dni, el nombre y apellidos, fecha de nacimiento (en formato texto “DD/MM/AAAA”), email y teléfono, siempre que tengamos inscripciones disponibles (tengamos menos de 100 inscritos en el momento de la inscripción), siendo el dorsal de esa persona inscrita el índice de ocupación en el array que usaremos para la inscripción + 1. Es decir, si una persona está en el array en el índice 10, si dorsal es el 11.
+
+Tareas a realizar ejercicio 1 (Java):
+1. La aplicación tendrá como interfaz base el menú que tenga las opciones:
+
+CARRERAS URBANAS
+Sistema de control de participantes:Inscribir participante.Borrar participante (por DNI)Mostrar lista participantes (todos los datos + dorsal)(o cualquier otra tecla) Salir
+
+2. Realizar el proyecto incluyendo el menú en una clase Principal con método main, programar a su vez una clase “Participante”. La gestión de las inscripciones se realizará sobre un array de “Participantes”. 
+
+
+Ejercicio 2
+Escribe una función que utilizando dos arrays de números int, de 15 posiciones cada uno, (en total 30 valores), obtenga y devuelva un array de String de 15 posiciones con el resultado de la “Quiniela” resultado de cada pareja de números correspondiente al resultado de los goles almacenados en los arrays de entrada. Cada pareja de valores de entrada en una posición “n” representará los goles pertenecientes a un equipo de una competición de fútbol. Es decir, cuando se lee la posición 0, dos valores: 3 y 2, por ejemplo, significa que un equipo consiguió 3 goles y el adversario 2, y el resultado de la quiniela en la posición 0 es “1”. Si hay empate de goles, “x” y si el segundo resultado es mayor que el primero, un “2”.
+Probar la función desde un método main leyendo los valores de entrada con el Scanner.
+
+Ejercicio 3
+Realiza una función que obtenga en un String, dado dos números int de entrada llamado semilla y alto la siguiente matriz:
+
+Semilla 6.              Semilla 7    Semilla -2
+Alto 6.                    Alto 4.        Alto 5
+
+1 6 1                     1 7 1         1 -2 1
+2 10 2                    2 11 2        2 2 2
+3 16 3                    3 17 3        3 8 3
+4 24 4                    4 25 4        4 16 4
+5 34 5                    5 26 5
+6 46 6
+
+Todas tienen líneas de tres números. El número de líneas total es la variable alto. Y la columna de la izquierda y de la derecha son iguales desde 1 hacia arriba de uno en uno, y la columna central es la semilla en la primera fila y en las siguientes la semilla de la fila anterior más los elementos a su izquierda y derecha.
+Realiza la función y pruébala desde un main que pida en bucle parejas de números hasta que alto sea 0 o negativo (semilla puede ser cualquier int), imprimiendo el resultado en la pantalla.
+Nota: para meter dos líneas en un solo String usa “\n”.

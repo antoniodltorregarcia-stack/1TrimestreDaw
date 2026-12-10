@@ -10,12 +10,14 @@ public class Cliente {
     private String nombre;
     private double sueldo;
     private int edad;
+    private int password;
     
-    public Cliente(String dni, String nombre, double sueldo, int edad) {
+    public Cliente(String dni, String nombre, double sueldo, int edad, int password) {
         this.dni = dni;
         this.nombre = nombre;
-        this.edad = edad;
         this.sueldo = sueldo;
+        this.edad = edad;
+        this.password = password;
     }
     
     public String getDni() {
@@ -48,5 +50,13 @@ public class Cliente {
     
     public void setEdad(){
         this.edad = edad;
+    }
+    
+    public int getPassword() {
+        return password;
+    }
+    
+    public void setPassword(){
+        this.password = password;
     }
 }

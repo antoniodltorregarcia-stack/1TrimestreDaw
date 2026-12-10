@@ -44,6 +44,8 @@ public class Principal {
                                     listaClientes = agregarCliente(listaClientes,c);
                                     break;
                                 case 3:
+                                    String buscador = Funcion.leerString(sc, "Introduce el dni del cliente a Eliminar");
+                                    listaClientes = eliminarCliente(listaClientes,buscador);
                                     break;
                                 case 0:
                                     break;
@@ -58,6 +60,7 @@ public class Principal {
                     System.out.println();
                     break;
                 case 2:
+                    
                     break;
                 default:
                     System.out.println("Opcion no válida");
@@ -82,6 +85,7 @@ public class Principal {
             System.out.println("Nombre: " + c.getNombre());
             System.out.println("Sueldo: " + c.getSueldo());
             System.out.println("Edad: " + c.getEdad());
+            System.out.println("Contraseña: " + c.getPassword());
             System.out.println();
         }
     }
@@ -91,9 +95,9 @@ public class Principal {
         String nombre = Funcion.leerString(sc, "Introduce el nombre completo");
         double sueldo = Funcion.leerDouble(sc, "Introduce el saldo");
         int edad = Funcion.leerInt(sc, "Introduce la edad");
+        int password = Funcion.leerInt(sc, "Introduce la contraseña");
         
-        
-        Cliente c = new Cliente (dni,nombre,sueldo, edad);
+        Cliente c = new Cliente (dni,nombre,sueldo, edad, password);
         
         return c;
     }
@@ -108,5 +112,32 @@ public class Principal {
         nuevaLista[nuevaLista.length - 1] = c;
         
         return nuevaLista;
+    }
+    
+    public static Cliente [] eliminarCliente (Cliente listaClientes[], String buscador) {
+        
+        Cliente nuevaLista[] = new Cliente [listaClientes.length - 1];
+        int posicion = -1;
+        
+        for (int i = 0; i < listaClientes.length; i++) {
+            if (listaClientes[i].getDni().equalsIgnoreCase(buscador)) {
+                posicion = i;
+            }
+        }
+        
+        if(posicion == -1) {
+            System.out.println("No existe este cliente");
+            return listaClientes;
+        } else {
+            int cont = 0;
+            for(int i = 0; i < listaClientes.length; i++) {
+                if (i != posicion) {
+                    nuevaLista[cont] = listaClientes[i];
+                    cont++;
+                }
+            }
+            System.out.println("Cliente eliminado");
+            return nuevaLista;
+        }
     }
 }

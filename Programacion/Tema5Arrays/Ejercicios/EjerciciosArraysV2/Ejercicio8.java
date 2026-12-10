@@ -12,7 +12,7 @@ public class Ejercicio8 {
     public static void main (String[]args) {
         Scanner sc = new Scanner(System.in);
         
-        int tamanio = 3;
+        int tamanio = 4;
         int total = 0;
         int suma = 0;
         

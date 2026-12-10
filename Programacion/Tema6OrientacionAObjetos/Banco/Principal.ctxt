@@ -11,4 +11,6 @@ comment4.params=sc
 comment4.target=Cliente\ registrarCliente(java.util.Scanner)
 comment5.params=listaClientes\ c
 comment5.target=Cliente[]\ agregarCliente(Cliente[],\ Cliente)
-numComments=6
+comment6.params=listaClientes\ buscador
+comment6.target=Cliente[]\ eliminarCliente(Cliente[],\ java.lang.String)
+numComments=7

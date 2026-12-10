@@ -1,0 +1,12 @@
+#BlueJ class context
+comment0.target=Ejercicio2
+comment0.text=\r\n\ Escribe\ una\ funci\u00F3n\ que\ utilizando\ dos\ arrays\ de\ n\u00FAmeros\ int,\ de\ 15\ posiciones\ cada\ uno,\r\n\ (en\ total\ 30\ valores),\ obtenga\ y\ devuelva\ un\ array\ de\ String\ de\ 15\ posiciones\ con\ el\ resultado\ de\ la\ \u201CQuiniela\u201D\r\n\ resultado\ de\ cada\ pareja\ de\ n\u00FAmeros\ correspondiente\ al\ resultado\ de\ los\ goles\ almacenados\ en\ los\ arrays\ de\ entrada.\r\n\ Cada\ pareja\ de\ valores\ de\ entrada\ en\ una\ posici\u00F3n\ \u201Cn\u201D\ representar\u00E1\ los\ goles\ \r\n\ pertenecientes\ a\ un\ equipo\ de\ una\ competici\u00F3n\ de\ f\u00FAtbol.\r\n\ Es\ decir,\ cuando\ se\ lee\ la\ posici\u00F3n\ 0,\ dos\ valores\:\ 3\ y\ 2,\ por\ ejemplo,\ significa\ que\ un\ equipo\ consigui\u00F3\ 3\ goles\ y\ el\ adversario\ 2,\r\n\ y\ el\ resultado\ de\ la\ quiniela\ en\ la\ posici\u00F3n\ 0\ es\ \u201C1\u201D.\r\n\ Si\ hay\ empate\ de\ goles,\ \u201Cx\u201D\ y\ si\ el\ segundo\ resultado\ es\ mayor\ que\ el\ primero,\r\n\ un\ \u201C2\u201D.\r\n\ \r\n\ Probar\ la\ funci\u00F3n\ desde\ un\ m\u00E9todo\ main\ leyendo\ los\ valores\ de\ entrada\ con\ el\ Scanner.\r\n\ \r\n\ @author\ (your\ name)\ \r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+comment2.params=Equipo1\ Equipo2\ sc
+comment2.target=void\ rellenarAmbos(int[],\ int[],\ java.util.Scanner)
+comment3.params=Equipo1\ Equipo2
+comment3.target=java.lang.String[]\ devolverResultado(int[],\ int[])
+comment4.params=Resultado
+comment4.target=void\ pintarResultado(java.lang.String[])
+numComments=5

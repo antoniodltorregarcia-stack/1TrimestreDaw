@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=Ejercicio9
+comment0.text=\r\n\ Dise\u00F1a\ una\ aplicaci\u00F3n\ para\ gestionar\ la\ llegada\ a\ meta\ de\ los\ participantes\ de\ una\ carrera.\r\n\ Cada\ uno\ de\ ellos\ dispone\ de\ un\ dorsal\ (un\ n\u00FAmero\ entero)\ que\ los\ identifica.\ En\ la\ aplicaci\u00F3n\ se\ introduce\ el\ n\u00FAmero\ de\ dorsal\r\n\ de\ cada\ corredor\ cuando\ este\ llega\ a\ la\ meta.\ Para\ indicar\ que\ la\ carrera\ ha\ finalizado\ (han\ llegado\ todos\ los\ corredores\ a\ la\ meta),\r\n\ se\ introduce\ como\ dorsal\ el\ n\u00FAmero\ -1.\ \r\n\ \r\n\ A\ continuaci\u00F3n,\ la\ aplicaci\u00F3n\ solicita\ informaci\u00F3n\ extra\ de\ los\ corredores.\ En\ primer\ lugar,\r\n\ se\ introducen\ los\ dorsales\ de\ todos\ los\ corredores\ menores\ de\ edad;para\ premiarlos\ por\ su\ esfuerzo\ se\ les\ avanza\ un\ puesto\ en\ el\r\n\ ranking\ general\ de\ la\ carrera,\ es\ decir,\ es\ como\ si\ hubieran\ adelantado\ al\ corredor\ que\ llevaban\ delante.\ En\ Segundo\ lugar,\r\n\ se\ introducen\ los\ dorsales\ de\ los\ corredores\ que\ han\ dado\ positivo\ en\ el\ test\ antidopaje,\ lo\ que\ provoca\ su\ expulsi\u00F3n\ inmediata.\r\n\ \r\n\ Para\ finalizar,\ se\ introducen\ los\ dorsales\ de\ los\ corredores\ que\ no\ han\ pagado\ su\ inscripci\u00F3n\ en\ la\ carrera,\r\n\ lo\ que\ provoca\ que\ se\ releguen\ a\ los\ \u00FAltimos\ puestos\ del\ ranking\ general.\ La\ aplicaci\u00F3n\ debe\ mostrar\ los\ dorsales\ de\ los\ corredores\r\n\ que\ han\ conseguido\ las\ medallas\ de\ oro,\ plata\ y\ bronce.\ \r\n\ \r\n\ @author\ (your\ name)\ \r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+comment2.params=dorsales
+comment2.target=void\ pintarArray(int[])
+comment3.params=dorsales\ dorsal
+comment3.target=int[]\ agregarCorredor(int[],\ int)
+comment4.params=dorsales\ dorsal
+comment4.target=int[]\ adelantarMenores(int[],\ int)
+comment5.params=dorsales\ dorsal
+comment5.target=int[]\ eliminarDopados(int[],\ int)
+comment6.params=dorsales\ dorsal
+comment6.target=int[]\ atrasarMorosos(int[],\ int)
+numComments=7

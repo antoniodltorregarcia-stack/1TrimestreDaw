@@ -1,0 +1,14 @@
+#BlueJ class context
+comment0.target=Ejercicio1Principal
+comment0.text=\r\n\ Ejercicio\ 1.\ Proyecto\ \u201CCarrera\ popular\u201D.\ Tenemos\ un\ proyecto\ donde\ necesitamos\ implementar\ un\ prototipo.\r\n\ \r\n\ Se\ trata\ de\ un\ sistema\ de\ control\ de\ inscripciones\ de\ personas\ en\ una\ carrera\ popular\ urbana.\ La\ carrera\ tendr\u00E1\ como\ m\u00E1ximo\ 100\ participantes.\r\n\ Un\ participante\ puede\ inscribirse\ en\ la\ carrera\ dando\ su\ dni,\ el\ nombre\ y\ apellidos,\ fecha\ de\ nacimiento\ (en\ formato\ texto\ \u201CDD/MM/AAAA\u201D),\ email\r\n\ y\ tel\u00E9fono,\ siempre\ que\ tengamos\ inscripciones\ disponibles\ (tengamos\ menos\ de\ 100\ inscritos\ en\ el\ momento\ de\ la\ inscripci\u00F3n),\ siendo\ el\ dorsal\r\n\ de\ esa\ persona\ inscrita\ el\ \u00EDndice\ de\ ocupaci\u00F3n\ en\ el\ array\ que\ usaremos\ para\ la\ inscripci\u00F3n\ +\ 1.\ Es\ decir,\ si\ una\ persona\ est\u00E1\ en\ el\ array\ en\r\n\ el\ \u00EDndice\ 10,\ si\ dorsal\ es\ el\ 11.\r\n\ \r\n\ Tareas\ a\ realizar\ ejercicio\ 1\ (Java)\:\r\n\ \r\n\ 1.\ La\ aplicaci\u00F3n\ tendr\u00E1\ como\ interfaz\ base\ el\ men\u00FA\ que\ tenga\ las\ opciones\:\r\n\ \r\n\ CARRERAS\ URBANAS\r\n\ \r\n\ Sistema\ de\ control\ de\ participantes\:\r\n\ Inscribir\ participante.\r\n\ Borrar\ participante\ (por\ DNI)\r\n\ Mostrar\ lista\ participantes\ (todos\ los\ datos\ +\ dorsal)\r\n\ (o\ cualquier\ otra\ tecla)\ Salir\r\n\ \r\n\ 2.\ Realizar\ el\ proyecto\ incluyendo\ el\ men\u00FA\ en\ una\ clase\ Principal\ con\ m\u00E9todo\ main,\ programar\ a\ su\ vez\ una\ clase\ \u201CParticipante\u201D.\r\n\ La\ gesti\u00F3n\ de\ las\ inscripciones\ se\ realizar\u00E1\ sobre\ un\ array\ de\ \u201CParticipantes\u201D.\ \r\n\ \r\n\ @author\ (Tony)\ \r\n\ @version\ (Ejercicio1.TipoExamen)\r\n
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+comment2.params=sc
+comment2.target=Participante\ inscribirParticipante(java.util.Scanner)
+comment3.params=listaParticipantes\ p
+comment3.target=Participante[]\ agregarParticipante(Participante[],\ Participante)
+comment4.params=listaParticipantes\ clave
+comment4.target=Participante[]\ eliminarParticipante(Participante[],\ java.lang.String)
+comment5.params=listaParticipantes
+comment5.target=void\ mostrarListaParticipantes(Participante[])
+numComments=6
