@@ -30,7 +30,7 @@ public class Ejercicio11 {
         
         int posicion = 0;
         for (int i = 1; num1 <= n; i++) {
-            System.out.print(num1 + " ");
+            
             
             int siguiente = num1 + num2;
             
