@@ -1,12 +1,12 @@
 #BlueJ package file
-editor.fx.0.height=737
-editor.fx.0.width=814
-editor.fx.0.x=684
-editor.fx.0.y=48
-objectbench.height=140
+editor.fx.0.height=0
+editor.fx.0.width=0
+editor.fx.0.x=0
+editor.fx.0.y=0
+objectbench.height=139
 objectbench.width=1511
 package.divider.horizontal=0.6
-package.divider.vertical=0.7948504983388706
+package.divider.vertical=0.7962347729789591
 package.editor.height=568
 package.editor.width=1397
 package.editor.x=0
@@ -20,7 +20,7 @@ package.showUses=true
 project.charset=UTF-8
 readme.height=60
 readme.name=@README
-readme.width=49
+readme.width=48
 readme.x=10
 readme.y=10
 target1.height=82
