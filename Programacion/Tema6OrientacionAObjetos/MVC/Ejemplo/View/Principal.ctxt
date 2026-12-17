@@ -1,0 +1,20 @@
+#BlueJ class context
+comment0.target=Principal
+comment0.text=\r\n\ Write\ a\ description\ of\ class\ Principal\ here.\r\n\ \r\n\ @author\ (your\ name)\ \r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+comment2.params=sc
+comment2.target=Model.Hotel\ crearHotel(java.util.Scanner)
+comment3.params=h
+comment3.target=void\ mostrarHotel(Model.Hotel)
+comment4.params=sc
+comment4.target=Model.Cliente\ crearCliente(java.util.Scanner)
+comment5.params=listaClientes\ nuevoCliente
+comment5.target=Model.Cliente[]\ agregarClientes(Model.Cliente[],\ Model.Cliente)
+comment6.params=listaClientes\ dniEliminar
+comment6.target=Model.Cliente[]\ eliminarClientes(Model.Cliente[],\ java.lang.String)
+comment7.params=listaClientes
+comment7.target=void\ mostrarClientesDescuento(Model.Cliente[])
+comment8.params=listaClientes
+comment8.target=void\ mostrarClientes(Model.Cliente[])
+numComments=9

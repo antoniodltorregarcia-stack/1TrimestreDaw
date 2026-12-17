@@ -1,0 +1,115 @@
+Clases:
+
+Item
+Encantamiento
+Jugador
+Principal
+
+Ideas:
+
+Control de nº de estanterias(niveles de encantamiento).
+Filtro por tipo de objetos: (armas, herramientas, armaduras).
+Aleatoriedad (investigar como lo hace Minecraft).
+Niveles de experiencia: (gasto por niveles).
+
+Encantamientos:
+
+Aquí tienes la lista completa y actualizada de los encantamientos de Minecraft organizados por tipo de objeto, incluyendo su nivel máximo y si son exclusivos de tesoro (solo se consiguen en cofres, pesca, aldeanos o yunque, nunca en la mesa de encantamientos): [1] (https://help.minecraft.net/hc/en-us/articles/360058730912-All-Enchantments-in-Minecraft), [2] (https://minecraft.wiki/w/Enchantment), [3] (https://minecraft.fandom.com/es/wiki/Encantamiento)
+
+🌐 Globales (Aplicables a casi todo)
+
+Estos se pueden aplicar a cualquier herramienta, arma o pieza de armadura con durabilidad 
+
+• Irrompibilidad (Unbreaking) — Nivel III
+• Reparación (Mending) — Nivel I (Solo tesoro)
+• Maldición de desaparición (Curse of Vanishing) — Nivel I 
+
+🛡️ Armaduras
+
+Generales (Casco, Pechera, Pantalones y Botas)
+
+• Protección (Protection) — Nivel IV (Incompatible con otras protecciones)
+• Protección contra el fuego (Fire Protection) — Nivel IV
+• Protección contra explosiones (Blast Protection) — Nivel IV
+• Protección contra proyectiles (Projectile Protection) — Nivel IV
+• Espinas (Thorns) — Nivel III
+• Maldición de ligamento (Curse of Binding) — Nivel I (Solo tesoro / maldición)
+
+Exclusivos de Casco
+
+• Respiración (Respiration) — Nivel III
+• Afinidad acuática (Aqua Affinity) — Nivel I 
+
+Exclusivos de Pantalones
+
+• Sigilo veloz (Swift Sneak) — Nivel III (Solo tesoro en Ciudades Antiguas)
+
+Exclusivos de Botas
+
+• Caída de pluma (Feather Falling) — Nivel IV
+• Agilidad acuática (Depth Strider) — Nivel III (Incompatible con Paso helado)
+• Paso helado (Frost Walker) — Nivel II (Solo tesoro / incompatible con Agilidad acuática)
+• Velocidad del alma (Soul Speed) — Nivel III (Solo tesoro en el Nether)
+
+⚔️ Armas Cuerpo a Cuerpo
+
+Espadas
+
+• Filo (Sharpness) — Nivel V (Incompatible con Castigo y Perdición de los artrópodos)
+• Castigo (Smite) — Nivel V (Daño extra a no-muertos)
+• Perdición de los artrópodos (Bane of Arthropods) — Nivel V (Daño extra a arañas, lepisma, etc.)
+• Aspecto ígneo (Fire Aspect) — Nivel II
+• Empuje (Knockback) — Nivel II
+• Botín (Looting) — Nivel III
+• Filo arrasador (Sweeping Edge) — Nivel III (Exclusivo de Java Edition) 
+
+Maza (Mace)
+
+• Densidad (Density) — Nivel V (Incompatible con Fisura, Filo, Castigo y Perdición)
+• Fisura (Breach) — Nivel IV (Incompatible con Densidad y los de daño de espada)
+• Ráfaga de viento (Wind Burst) — Nivel III (Solo tesoro en Cámaras de Prueba)
+
+
+🏹 Armas a Distancia
+
+Arco
+
+• Poder (Power) — Nivel V
+• Retroceso (Punch) — Nivel II
+• Llama (Flame) — Nivel I
+• Infinidad (Infinity) — Nivel I 
+
+Ballesta
+
+• Carga rápida (Quick Charge) — Nivel III
+• Multidisparo (Multishot) — Nivel I (Incompatible con Perforación)
+• Perforación (Piercing) — Nivel IV 
+
+Tridente
+
+• Empalamiento (Impaling) — Nivel V
+• Lealtad (Loyalty) — Nivel III (Incompatible con Propulsión acuática)
+• Conductividad (Channeling) — Nivel I (Incompatible con Propulsión acuática)
+• Propulsión acuática (Riptide) — Nivel III 
+
+⛏️ Herramientas
+
+
+Picos, Palas y Azadas
+
+• Eficiencia (Efficiency) — Nivel V
+• Fortuna (Fortune) — Nivel III (Incompatible con Toque de seda)
+• Toque de seda (Silk Touch) — Nivel I 
+
+Hacha
+
+• Eficiencia (Efficiency) — Nivel V
+• Fortuna (Fortune) — Nivel III (Incompatible con Toque de seda)
+• Toque de seda (Silk Touch) — Nivel I
+
+
+Caña de Pescar
+
+• Suerte marina (Luck of the Sea) — Nivel III
+• Atracción (Lure) — Nivel III 
+

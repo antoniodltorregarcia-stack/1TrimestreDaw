@@ -1,0 +1,22 @@
+#BlueJ class context
+comment0.target=Jugador
+comment0.text=\r\n\ Write\ a\ description\ of\ class\ Jugador\ here.\r\n\ \r\n\ @author\ (your\ name)\ \r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=nivel\ nEstanerias\ nLapis
+comment1.target=Jugador(int,\ int,\ int)
+comment2.params=
+comment2.target=int\ getNivel()
+comment3.params=nivel
+comment3.target=void\ setNivel(int)
+comment4.params=
+comment4.target=int\ getNEstanterias()
+comment5.params=nEstanterias
+comment5.target=void\ setNEstaterias(int)
+comment6.params=
+comment6.target=int\ getNLapis()
+comment7.params=nLapis
+comment7.target=void\ setNLapis(int)
+comment8.params=nivel\ fuerzaEncantamiento
+comment8.target=int\ restarNiveles(int,\ int)
+comment9.params=nLapis\ fuerzaEncantamiento
+comment9.target=int\ restarLapis(int,\ int)
+numComments=10
